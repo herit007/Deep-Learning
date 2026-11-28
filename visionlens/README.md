@@ -5,10 +5,6 @@
 
 A real-time computer-vision pipeline in one Jupyter notebook: cheap classical image processing (morphology, bitwise operations, histograms) followed by two pretrained deep-learning detectors (YuNet for faces, YOLOv8n for objects), joined into one webcam stream and benchmarked.
 
-## Video
-Recorded explanation (face + screen, 5-10 min): **[ADD YOUR GOOGLE DRIVE / YOUTUBE LINK HERE]**
-File name: `CV_PR3_Herit_GRID.mp4`
-
 ## Repository structure
 ```
 CV_PR3/
