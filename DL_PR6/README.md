@@ -48,9 +48,6 @@ A decoder generates one token at a time and feeds it back as input. The KV-cache
 ![Causal mask](plots/causal_mask.png)
 *Figure 3: Causal attention. All weights above the diagonal are zero.*
 
-![Cross-attention](plots/cross_attention.png)
-*Figure 4: T5 cross-attention, output tokens against input tokens (created by the full run).*
-
 ## Evaluation results
 <!--eval-->
 *Pending: run the notebook to fill in accuracy, precision, recall, F1 and the truncation study.*
@@ -67,6 +64,3 @@ pip install -r requirements.txt
 python make_submission.py
 ```
 This executes `DL_PR6.ipynb`, saves the plots, exports `DL_PR6.html` and creates the submission ZIP.
-
-## Video
-Video link: *add your Google Drive or unlisted YouTube link here*
