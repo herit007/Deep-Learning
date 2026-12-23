@@ -1,8 +1,7 @@
 # Sentiment Analysis with RNN, LSTM and GRU (Deep Learning PR 5)
 
 Binary sentiment classification (positive / negative) of 50,000 IMDB movie reviews in TensorFlow/Keras, comparing an ANN baseline, SimpleRNN, LSTM, stacked LSTM and GRU.
-
-**Author:** Herit · **GRID:** `YOUR_GRID` · Red & White Skill Education
+**Author:** `Herit` · **GRID:** `11431` · Red & White Skill Education
 **Files:** [`DL_PR5.ipynb`](DL_PR5.ipynb) · [`DL_PR5.html`](DL_PR5.html) · [`plots/`](plots)
 
 ## Dataset
