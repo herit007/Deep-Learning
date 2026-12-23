@@ -80,6 +80,3 @@ Then choose Restart and Run All.
 
 ![Confusion matrix](outputs/rnn_confusion_matrix.png)
 *Confusion matrix*
-
-## Video
-Video link: *add your Google Drive or unlisted YouTube link here*
